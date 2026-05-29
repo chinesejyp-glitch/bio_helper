@@ -1,1 +1,5 @@
-dist/
+dist/*
+!dist/.gitkeep
+!dist/biomed-manuscript-writer.zip
+!dist/biomed-results-figures.zip
+!dist/biomed-reviewer.zip
