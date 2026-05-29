@@ -1,0 +1,4 @@
+interface:
+  display_name: "Biomed Reviewer"
+  short_description: "Biomedical manuscript review and rebuttal"
+  default_prompt: "Use $biomed-reviewer to review this biomedical manuscript or draft and tell me the main risks, fixes, and rebuttal strategy."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Biomed Results and Figures"
+  short_description: "Biomedical results, figures, and legends"
+  default_prompt: "Use $biomed-results-figures to turn these biomedical results into figure plans, legends, or results-section text."

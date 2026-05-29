@@ -1,0 +1,4 @@
+interface:
+  display_name: "Biomed Manuscript Writer"
+  short_description: "Biomedical manuscript drafting and revision"
+  default_prompt: "Use $biomed-manuscript-writer to draft or revise a biomedical manuscript section from my notes, data, or rough text."
